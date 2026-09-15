@@ -1,6 +1,5 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" /> Hey! My name is Deniz</h1>
 
-<p>I'm Deniz ACAROGLU. Im a freelance web developer in Ontario/Canada. Right now I'm transitioning to Full Stack with node.js. </p>
 
 <h2>My Projects</h2>
 <table>
