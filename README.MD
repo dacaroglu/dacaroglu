@@ -1,158 +1,34 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" /> Hey! My name is Deniz</h1>
+<img src="https://raw.githubusercontent.com/dacaroglu/dacaroglu/main/deniz.svg" width="100%" alt="Deniz Acaroglu · Python Backend Developer · Toronto, Canada">
 
+[LinkedIn](https://www.linkedin.com/in/dacaroglu/) &nbsp; · &nbsp; [Email](mailto:info@dacaroglu.ca) &nbsp; · &nbsp; [Product walkthrough](https://github.com/dacaroglu/OrderFlow-Showcase) &nbsp; · &nbsp; [Python code sample](https://github.com/dacaroglu/AI-Dev-Orchestrator/blob/main/review_gate/core.py)
 
-<h2>My Projects</h2>
-<table>
-    <thead>
-        <tr>
-            <td>Field</td>
-            <td>Project Name</td>
-            <td>Tech</td>
-        </tr>
-    </thead>
-    <tbody>
-       <tr>
-  <td style="color:#2FFF00;">Sports Analytics</td>
-  <td>
-    <a target="_blank" href="https://football.dacaroglu.ca" title="Live app">
-      Football Analytics Platform (live) — SofaScore-style stats, odds tools, and model playground
-    </a>
-  </td>
-  <td>
-    <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-    <img alt="Vite" src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-    <img alt="TailwindCSS" src="https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-    <img alt="Django" src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" />
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-    <img alt="Celery" src="https://img.shields.io/badge/-Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
-    <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-    <img alt="Nginx" src="https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-    <img alt="Cloudflare" src="https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-  </td>
-</tr>
+I build APIs and background services with **Python, Django, FastAPI and PostgreSQL**. Outside work, I design and 3D print reptile accessories. Two of the projects below started with problems I ran into in my own workshop.
 
-<tr>
-  <td>IoT / Ops</td>
-  <td title="Repo available on request">
-    <span>
-      <a href="https://github.com/dacaroglu/Reptile_Center">
-Reptile Command Center — husbandry dashboard &amp; automations (tasks, inventory, sensor ingest)
-</a>
-    </span>
-  </td>
-  <td>
-    <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-    <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    <img alt="Uvicorn" src="https://img.shields.io/badge/-Uvicorn-222222?style=flat-square&logo=python&logoColor=white" />
-    <img alt="SQLAlchemy" src="https://img.shields.io/badge/-SQLAlchemy-D71F00?style=flat-square&logo=databricks&logoColor=white" />
-    <img alt="Alembic" src="https://img.shields.io/badge/-Alembic-4B8BBE?style=flat-square&logo=python&logoColor=white" />
-    <img alt="Nginx" src="https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-    <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-    <img alt="Home Assistant" src="https://img.shields.io/badge/-Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white" />
-    <img alt="ESPHome" src="https://img.shields.io/badge/-ESPHome-000000?style=flat-square&logo=esphome&logoColor=white" />
-  </td>
-</tr>
+## Selected work
 
+### [OrderFlow](https://github.com/dacaroglu/OrderFlow-Showcase) &nbsp;·&nbsp; Production planning for 3D printing
 
-  <tr>
-            <td>Node Express Project</td>
-            <td><a href='https://github.com/dacaroglu/Spotify-BestSongsPlayer'>Spotify Weekly Best Song playlist Creator</a></td>
-            <td>
-              <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-              <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-              <img alt="Materialize" src="https://img.shields.io/badge/-Material-43853d?style=flat-square&logo=css&logoColor=white" />
-            <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-            </td>
-        </tr>
-        </tr>
-        <tr>
-            <td>React Project</td>
-            <td><a href='https://github.com/dacaroglu/crypto-news'>A project about using MERN stack showing crypto prices and select favorite coins from the websocket.</a></td>
-            <td>
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-    <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-            </td>
-        </tr>
-        <tr>
-            <td>Data Science Project</td>
-            <td><a href='https://github.com/dacaroglu/Flight-Delays'>Predicting Flight Delays</a></td>
-            <td>
-            <img alt="Python" src="https://img.shields.io/badge/-Python-430098?style=flat-square&logo=python&logoColor=white" />
-            </td>
-        </tr>
-        <tr>
-            <td>Data Science Project</td>
-            <td><a href='https://github.com/dacaroglu/creditCardApproval'>Predicting Credit Card Approvals </a></td>
-            <td>
-            <img alt="Python" src="https://img.shields.io/badge/-Python-430098?style=flat-square&logo=python&logoColor=white" />
-            </td>
-        </tr>
-        <tr>
-            <td>Data Analysis Project</td>
-            <td><a href='https://github.com/dacaroglu/CryptocurrencyMarketAnalysis'>A General Look to Cryptocurrency</a></td>
-            <td>
-            <img alt="Python" src="https://img.shields.io/badge/-Python-430098?style=flat-square&logo=python&logoColor=white" />
-            </td>
-        </tr>
-        <tr>
-            <td style="color:#2FFF00;">Ecommerce</td>
-            <td><a target='_blank' href='https://github.com/dacaroglu/Projects/tree/main/AskidanDavete'>Askidan Davete</a></td>
-            <td>
-                <img alt="PHP" src="https://img.shields.io/badge/-PHP-5D6AA4?style=flat-square&logo=php&logoColor=white" />
-                <img alt="Ajax" src="https://img.shields.io/badge/-Ajax-779796?style=flat-square&logo=Node.js&logoColor=white" />
-                <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-417399?style=flat-square&logo=mysql&logoColor=white" />
-                <img alt="UiKit" src="https://img.shields.io/badge/-UiKit-2394E8?style=flat-square&logo=Node.js&logoColor=white" />
-                <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" />
-            </td>
-        </tr>
-        <tr>
-            <td>Ecommerce</td>
-            <td><a target='_blank' href='https://github.com/dacaroglu/Projects/tree/main/SanatMahal'>Sanat Mahal</a></td>
-            <td>
-                <img alt="PHP" src="https://img.shields.io/badge/-PHP-5D6AA4?style=flat-square&logo=php&logoColor=white" />
-                <img alt="Ajax" src="https://img.shields.io/badge/-Ajax-779796?style=flat-square&logo=Node.js&logoColor=white" />
-                <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-417399?style=flat-square&logo=mysql&logoColor=white" />
-            </td>
-        </tr>
-    </tbody>
+Five orders, three products, one shared part. I wanted to know how many pieces to print and whether I had enough filament before I started a batch. OrderFlow groups parts across orders, reserves materials and puts failed prints back in the queue.
 
-</table>
-<h2>Tech I like</h2>
-<p>
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/-Python-430098?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" />
-  <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="Express" src="https://img.shields.io/badge/-Express-ffbf00?style=flat-square&logo=express&logoColor=white" />
-  <img alt="PHP" src="https://img.shields.io/badge/-PHP-5D6AA4?style=flat-square&logo=php&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-417399?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="Django" src="https://img.shields.io/badge/-Django-54655E?style=flat-square&logo=Django&logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/-Pandas-120750?style=flat-square&logo=pandas&logoColor=white" />
-  <img alt="Cognos" src="https://img.shields.io/badge/-Cognos-202124?style=flat-square&logo=ibm&logoColor=white" />
-  <img alt="Ajax" src="https://img.shields.io/badge/-Ajax-779796?style=flat-square&logo=javascript&logoColor=white" />
-</p>
-<h2>To Reach Me:</h2>
-<div>
-<a href='https://www.instagram.com/syhith/' target='_blank'>
-    <img src="assets/socials/instagram.svg" height="40em" align="center" alt="Follow Deniz on Instagram" title="Follow Deniz on Instagram"/>
-</a>
+[Desktop and mobile walkthrough](https://github.com/dacaroglu/OrderFlow-Showcase#orderflow) &nbsp; · &nbsp; [How I handle retries and concurrent writes](https://github.com/dacaroglu/OrderFlow-Showcase#backend-design)
 
-<a href='https://www.linkedin.com/in/dacaroglu/' target='_blank'>
-    <img src="assets/socials/linkedin.svg" height="40em" align="center" alt="Connect Deniz on Linkedin" title="Connect Deniz on Linkedin"/>
-</a>
+<details>
+<summary>Preview the production queue</summary>
+<br>
 
-<a href='mailto:info@dacaroglu.ca' target='_blank'>
-    <img src="assets/socials/mail.svg" height="40em" align="center" alt="Email Me" title="Email Me"/>
-</a>
-</div>
+<a href="https://github.com/dacaroglu/OrderFlow-Showcase"><img src="https://raw.githubusercontent.com/dacaroglu/OrderFlow-Showcase/main/images/queue-desktop.png" width="100%" alt="OrderFlow demo showing a 64 g material shortage across five orders"></a>
+</details>
+
+### [AI Dev Orchestrator](https://github.com/dacaroglu/AI-Dev-Orchestrator) &nbsp;·&nbsp; Async Python
+
+What if both reviewers pass a change, but another commit lands during review? This runnable example checks the exact revisions, collects code review and QA results concurrently, and holds stale changes for a fresh review. Simulated agents make the race condition easy to reproduce offline.
+
+[Read the implementation](https://github.com/dacaroglu/AI-Dev-Orchestrator/blob/main/review_gate/core.py) &nbsp; · &nbsp; [Run the scenarios](https://github.com/dacaroglu/AI-Dev-Orchestrator#try-the-race-condition) &nbsp; · &nbsp; [Explore the tests](https://github.com/dacaroglu/AI-Dev-Orchestrator/blob/main/tests/test_gate.py)
+
+### [Reptile Command Center](https://github.com/dacaroglu/Reptile_Center) &nbsp;·&nbsp; FastAPI and Home Assistant
+
+I built a service that receives temperature and humidity readings from Home Assistant. The sensors push updates from my local network, and the API stores them by enclosure so I can compare current readings with their history.
+
+---
+
+**Currently interested in** Python backend, API integration and developer tooling roles in Toronto or remotely across Canada.
